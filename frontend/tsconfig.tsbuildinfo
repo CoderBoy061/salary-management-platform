@@ -1,0 +1,1 @@
+{"root":["./src/main.tsx","./src/vite-env.d.ts","./src/models/employee.ts","./src/services/employeeapi.ts","./src/store/hooks.ts","./src/store/store.ts","./src/store/actions/employee.actions.ts","./src/store/constants/employee.constants.ts","./src/store/reducers/employee.reducer.ts","./src/views/app.tsx","./tests/app.test.tsx","./tests/setup.ts"],"version":"5.9.3"}
